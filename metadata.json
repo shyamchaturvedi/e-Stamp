@@ -1,0 +1,5 @@
+{
+  "name": "E-Stamp Certificate Generator",
+  "description": "A React application that generates a visually accurate, non-judicial e-Stamp certificate based on provided data, styled with Tailwind CSS for a professional and authentic appearance.",
+  "requestFramePermissions": []
+}
